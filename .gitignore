@@ -1,15 +1,20 @@
 
-# Python environment
+# Python virtual environments
+.env/
 venv/
 env/
-.env/
 
 # Python cache
 __pycache__/
 *.pyc
 
-# VS Code settings
+# Environment variables and secrets
+.env.local
+.env.development
+.env.production
+
+# VS Code
 .vscode/
 
-# Sensitive information
-config.ini
+# Other files
+*.log
